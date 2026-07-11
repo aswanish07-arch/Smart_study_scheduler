@@ -1,0 +1,55 @@
+[
+  {
+    "id": "1771068854533",
+    "username": "shana",
+    "email": "shanawadirehma@gmail.com",
+    "password": "$2a$10$KvlSWr5dW9a.nWJfwXWY9Of/wNDXSAurAHWdl9eUep8vtvNV/g0sG",
+    "createdAt": "2026-02-14T11:34:14.534Z"
+  },
+  {
+    "id": "1771070355218",
+    "username": "nandana",
+    "email": "nandanamk950@gmail.com",
+    "password": "$2a$10$lf8tuGkiRXHy0XgSR8ZIyOxnzkilbRZTKaOzCJLShU72Sl/pMSJMu",
+    "createdAt": "2026-02-14T11:59:15.218Z"
+  },
+  {
+    "id": "1774459897962",
+    "username": "aswani",
+    "email": "aswani@gmail.com",
+    "password": "$2a$10$ITp6cKRJ53D7Dd4u2G3WoOCjhJGlPJXzHtwkYyHL0s6rKkfw3p6Te",
+    "createdAt": "2026-03-25T17:31:37.962Z"
+  },
+  {
+    "id": "1774459949377",
+    "username": "hidha",
+    "email": "hidha@gmail.com",
+    "password": "$2a$10$g.m8V3HY5LYlefwi2o1KSuYxnyWvIY0oIq1Ug5dBWjFAXgSeXRNoa",
+    "createdAt": "2026-03-25T17:32:29.377Z"
+  },
+  {
+    "id": "1774460504314",
+    "username": "achu",
+    "email": "aswanish321@gmail.com",
+    "password": "$2a$10$zVYKzX//lnjTOdvsl9Rp9OgctchLs.RQ4f0yBpw5d9NEMRFRp61nS",
+    "createdAt": "2026-03-25T17:41:44.314Z",
+    "emailVerifiedAt": "2026-03-25T17:41:44.314Z"
+  },
+  {
+    "id": "1774462390525",
+    "username": "jo",
+    "email": "jjyothika015@gmail.com",
+    "password": "$2a$10$Njpd9YPQlLQ5ojR33OnE8..geklBpQIxHMXV21Cd5GDtjp8Qo63fq",
+    "createdAt": "2026-03-25T18:13:10.525Z",
+    "emailVerifiedAt": "2026-03-25T18:13:10.525Z"
+  },
+  {
+    "id": "1774462878107",
+    "username": "ash",
+    "email": "aswanish07@gmail.com",
+    "password": "$2a$10$gCa72yhkrnXwIqgv7QdJkuJvPZ3hUPpJdMtlWoCUl44as.rTvq8Ie",
+    "createdAt": "2026-03-25T18:21:18.107Z",
+    "emailVerifiedAt": "2026-03-25T18:21:18.107Z",
+    "passwordUpdatedAt": "2026-03-25T18:30:06.550Z"
+  }
+]
